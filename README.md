@@ -1,0 +1,3 @@
+# Sovereign Dashboard
+
+Static personal workspace frontend. No private data or access credentials belong in this repository. Enable GitHub Pages from main / (root). Connect only to a private data repository using a short-lived fine-grained token restricted to that repository, with Contents read/write and Metadata read permissions. The token remains in page memory; never commit it. Review the published code before entering credentials. Repository records and uploaded files are not independently encrypted; Git history retains previous versions. Redact sensitive data and use a trusted device. Live authentication and upload testing are required before production use.
